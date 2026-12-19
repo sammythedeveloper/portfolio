@@ -51,7 +51,7 @@ export default function Hero() {
       className="relative flex min-h-screen flex-col overflow-hidden bg-second-base text-text-main"
     >
       {/* Top bar: same width as the content, so it doesn't touch the screen edges */}
-      <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 pt-10 md:px-10">
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 pt-15 md:px-10">
         <span style={serif} className="text-base text-text-muted">
           Toronto, Ontario
         </span>
