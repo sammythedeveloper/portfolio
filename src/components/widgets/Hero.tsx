@@ -75,14 +75,13 @@ export default function Hero() {
           style={serif}
           className="max-w-4xl text-6xl leading-[1.02] tracking-tight md:text-7xl lg:text-8xl"
         >
-          Full-stack engineer building{" "}
-          <span className="text-text-muted">web and mobile products.</span>
+          Full-stack developer building{" "}
+          <span className="text-text-muted">products.</span>
         </h1>
 
         <p className="mt-8 max-w-xl text-base leading-relaxed text-text-muted md:text-lg">
-          I design, build, and ship products from database to interface,
-          including a live SaaS platform, an Android app in testing, and an
-          AI-powered assistant.
+          I design, build, and ship products from interface
+          design to system architecture and database implementation.
         </p>
 
         {/* Stack chips */}
