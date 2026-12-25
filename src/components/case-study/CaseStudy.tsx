@@ -163,7 +163,7 @@ export default function CaseStudy({ data }: { data: CaseStudyData }) {
                 rel="noreferrer"
                 className="inline-flex items-center gap-1 border-b border-text-main/30 pb-0.5 font-medium transition hover:border-text-main"
               >
-                Pre release <ArrowUpRight size={14} />
+                Play Store <ArrowUpRight size={14} />
               </a>
             )}
           </Reveal>
