@@ -28,7 +28,6 @@ type Note = {
   rotate: number;
 };
 
-
 type Quadrant = {
   title: string;
   subtitle: string;
@@ -139,12 +138,16 @@ export default function CaseStudy() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="group flex items-center justify-between border-b border-black/10 py-4 transition-colors hover:text-text-main dark:border-white/10"
+                    className="group relative flex items-center justify-between border-b border-black/10 py-4 transition-colors hover:text-text-main dark:border-white/10"
                   >
-                    <span style={serif} className="text-2xl">
+                    <span
+                      style={serif}
+                      className="absolute left-1/2 -translate-x-1/2 text-2xl"
+                    >
                       {item.title}
                     </span>
-                    <span className="flex items-center gap-3 text-[11px] uppercase tracking-[0.14em] text-text-muted">
+
+                    <span className="ml-auto flex items-center gap-3 text-[11px] uppercase tracking-[0.14em] text-text-muted">
                       {item.category}
                       <ArrowUpRight
                         size={16}
@@ -171,17 +174,21 @@ export default function CaseStudy() {
                 transition={{ duration: 0.5, delay: qIndex * 0.1 }}
               >
                 {/* Header badge */}
-                <div className="inline-block max-w-full bg-[#111] px-5 py-3.5 text-[#F4F3EF] dark:bg-[#F4F3EF] dark:text-[#111]">
-                  <p className="text-base font-semibold">{quadrant.title}</p>
-                  <p className="mt-0.5 text-sm opacity-80">
-                    {quadrant.subtitle}
-                  </p>
+                <div className="mb-6 flex justify-center">
+                  <div className="inline-block max-w-full bg-[#111] px-5 py-3.5 text-center text-[#F4F3EF] dark:bg-[#F4F3EF] dark:text-[#111]">
+                    <p className="text-base font-semibold">{quadrant.title}</p>
+                    <p className="mt-0.5 text-sm opacity-80">
+                      {quadrant.subtitle}
+                    </p>
+                  </div>
                 </div>
 
                 {/* Notes */}
                 <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">
                   {quadrant.notes.map((note, nIndex) => {
-                    const isLinked = note.slug ? availableSlugs.has(note.slug) : false;
+                    const isLinked = note.slug
+                      ? availableSlugs.has(note.slug)
+                      : false;
                     const delay = qIndex * 0.1 + nIndex * 0.05;
 
                     const noteBody = (
