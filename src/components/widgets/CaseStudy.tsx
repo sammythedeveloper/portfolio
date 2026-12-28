@@ -28,6 +28,7 @@ type Note = {
   rotate: number;
 };
 
+
 type Quadrant = {
   title: string;
   subtitle: string;
@@ -53,10 +54,10 @@ const quadrants: Quadrant[] = [
         rotate: -2,
       },
       {
-        text: "Requests lost in email threads",
-        tag: "Soon",
+        text: "Approvals with no audit trail",
+        tag: "TeamOp",
         slug: "teamop",
-        color: MINT,
+        color: YELLOW,
         rotate: 1.5,
       },
       {
@@ -67,10 +68,10 @@ const quadrants: Quadrant[] = [
         rotate: 1,
       },
       {
-        text: "Approvals with no audit trail",
-        tag: "TeamOp",
-        slug: "Soon",
-        color: YELLOW,
+        text: "Requests lost in email threads",
+        tag: "Soon",
+        slug: "soon",
+        color: MINT,
         rotate: -1.5,
       },
     ],

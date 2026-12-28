@@ -1,6 +1,7 @@
 import type { CaseStudyData } from "@/components/case-study/types";
 import { cenlume } from "@/lib/case-studies/cenlume";
 import { devpulse } from "@/lib/case-studies/devpulse";
+import { teamop } from "@/lib/case-studies/teamop";
 export const QUADRANTS = [
   { title: "Discover", subtitle: "Where work gets lost or repeated" },
   { title: "Experiment", subtitle: "Small tests before big builds" },
@@ -84,8 +85,16 @@ export const caseStudies: CaseStudyEntry[] = [
     image: "/case-studies/Projects/devpulse.jpeg",
     data: devpulse,
   },
-  // To add a case study: create data/case-studies/<slug>.ts, import it here,
-  // and add an entry. To put a note on the wall, add it to WALL_NOTES.
+  
+  {
+    slug: "teamop",
+    title: teamop.title,
+    category: "SaaS",
+    summary: teamop.summary,
+    image: "/Projects/TeamOp.png",
+    data: teamop,
+  },
+
 ];
 
 export function getCaseStudy(slug: string) {

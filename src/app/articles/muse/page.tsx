@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "I Let Muse Post for Me | Samson D.",
@@ -17,9 +18,10 @@ export default function MuseArticle() {
       <article className="mx-auto max-w-2xl px-6 py-16 md:py-24">
         <Link
           href="/#case-study"
-          className="text-sm text-text-muted transition-colors hover:text-text-main"
+          className="inline-flex items-center gap-1 text-sm text-text-muted transition-colors hover:text-text-main"
         >
-          ← Back
+          <ArrowLeft size={16} />
+          Back
         </Link>
 
         <header className="mt-10">
@@ -34,9 +36,9 @@ export default function MuseArticle() {
         <div className="mt-10 flex flex-col gap-6 text-lg leading-relaxed text-text-muted">
           <p>
             For three weeks, I ran an experiment. I used an AI agent powered by
-            Meta&#39;s Muse to research and draft tech updates for my X account. It
-            ran every two hours throughout the day, looking for relevant stories
-            and turning them into potential posts.
+            Meta&#39;s Muse to research and draft tech updates for my X account.
+            It ran every two hours throughout the day, looking for relevant
+            stories and turning them into potential posts.
           </p>
 
           <p>
@@ -143,8 +145,8 @@ export default function MuseArticle() {
             I learned that the quality of the output depends heavily on the
             instructions given to the agent. A specific brief produces more
             relevant updates, while a vague one can lead to generic content.
-            Human review isn&#39;t just a safety net; it&#39;s part of making the entire
-            process useful.
+            Human review isn&#39;t just a safety net; it&#39;s part of making
+            the entire process useful.
           </p>
 
           <h2
@@ -154,8 +156,8 @@ export default function MuseArticle() {
             Results
           </h2>
           <p>
-            Interestingly, the biggest change I&#39;ve noticed hasn&#39;t been follower
-            growth. It&#39;s been engagement.
+            Interestingly, the biggest change I&#39;ve noticed hasn&#39;t been
+            follower growth. It&#39;s been engagement.
           </p>
 
           <p>
@@ -167,10 +169,11 @@ export default function MuseArticle() {
           </p>
 
           <p>
-            This is still an ongoing experiment, so I&#39;m not treating the results
-            as a definitive measure of what AI-generated content can achieve.
-            But the experience has shown me something valuable: an AI agent can
-            help maintain consistency without taking away the human element.
+            This is still an ongoing experiment, so I&#39;m not treating the
+            results as a definitive measure of what AI-generated content can
+            achieve. But the experience has shown me something valuable: an AI
+            agent can help maintain consistency without taking away the human
+            element.
           </p>
 
           <h2
@@ -181,22 +184,22 @@ export default function MuseArticle() {
           </h2>
           <p>
             Start with a specific brief. Tell the agent what topics matter, what
-            kind of updates you&#39;re interested in, and how you want your writing
-            to sound. Keep human approval mandatory, and verify factual claims
-            against original sources before publishing.
+            kind of updates you&#39;re interested in, and how you want your
+            writing to sound. Keep human approval mandatory, and verify factual
+            claims against original sources before publishing.
           </p>
 
           <p>
-            Most importantly, don&#39;t confuse automation with authenticity. Just
-            because an AI can write something doesn&#39;t mean it&#39;s something you
-            should publish.
+            Most importantly, don&#39;t confuse automation with authenticity.
+            Just because an AI can write something doesn&#39;t mean it&#39;s
+            something you should publish.
           </p>
 
           <p>
-            The useful part of an agent like Muse isn&#39;t that it works without
-            you. It&#39;s that it handles the repetitive parts of the process that
-            don&#39;t require your judgment, leaving you more time to focus on the
-            parts that do.
+            The useful part of an agent like Muse isn&#39;t that it works
+            without you. It&#39;s that it handles the repetitive parts of the
+            process that don&#39;t require your judgment, leaving you more time
+            to focus on the parts that do.
           </p>
         </div>
       </article>
